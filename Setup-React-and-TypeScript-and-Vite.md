@@ -1,6 +1,8 @@
 # React プロジェクト作成
 
-開発用コンテナ内で、React プロジェクトを作成（`/app` 直下で下記コマンドを実行する）
+開発用コンテナ内で、React プロジェクトを作成
+- 下記コマンドにより、Vite と TypeScript を使用する設定となる
+- ⚠️ `/app` 直下でコマンドを実行すること
 ```bash
 bun create vite@latest . --template react-swc-ts
 ```
