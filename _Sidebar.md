@@ -1,1 +1,8 @@
 - [[開発環境構築]]
+  - Step01: [[Setup environment Ubuntu on WSL2]]
+  - Step02: [[Setup Visual Studio Code]]
+  - Step03: [[Setup Docker and Docker Compose]]
+  - Step04: [[Setup Git]]
+  - Step05: [[Setup devcontainer]]
+  - Step06: [[Setup React and TypeScript and Vite]]
+  - Step07: [[Setup Biome]]
