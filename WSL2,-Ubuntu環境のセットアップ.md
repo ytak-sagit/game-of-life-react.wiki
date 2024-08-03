@@ -50,6 +50,3 @@ Windows側で、PowerShellを管理者権限で起動後、Windowsのドライ�
 ```powershell
 net use U: \\wsl$\ubuntu
 ```
-
-
--以上-
