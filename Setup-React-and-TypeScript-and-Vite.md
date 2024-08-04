@@ -16,7 +16,21 @@ bun create vite@latest . --template react-swc-ts
 bun install
 ```
 
-インストール完了後、起動確認。http://localhost:5173/ へアクセスして画面表示されればOK
+# `vite.config.ts` の修正
+
+ローカルマシンから `localhost` へアクセスできるように、設定ファイルを修正
+```diff
+export default defineConfig({
++ server: {
++   host: true,
++ },
+  plugins: [react()],
+})
+```
+
+# アプリケーション起動
+
+下記コマンド実行後、http://localhost:5173/ へアクセスして画面表示されればOK
 ```bash
 bun run dev
 ```
