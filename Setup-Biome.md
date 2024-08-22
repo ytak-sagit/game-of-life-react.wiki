@@ -41,4 +41,34 @@ bun uninstall \
 +    "lint": "bunx @biomejs/biome lint ./src",
 ```
 
+#### 2024/08/23追記
+
+- Biome の既定の設定では、インデントはタブが使用される
+  - `biome.json` の設定を変更
+- `organizeImports` を有効にしていると、VSCode でファイル保存時に `import` 文が壊れる問題
+  - `biome.json` の設定を変更
+  - 併せて、`devcontainer.json` にて VSCode の `organizeImports` を有効にするよう設定しておく
+- 参考: [コードフォーマッターとしてBiomeを使う](https://zenn.dev/lincwell_inc/articles/format-by-biome)
+
+```diff
+// biome.json
+{
+  "$schema": "https://biomejs.dev/schemas/1.8.3/schema.json",
+  "organizeImports": {
+-   "enabled": true
++   "enabled": false
+  },
++ "formatter": {
++   "indentStyle": "space"
++ },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "recommended": true
+    }
+  }
+}
+```
+
+
 その他、細かな設定はここでは行わない。必要に応じて今後実施する
