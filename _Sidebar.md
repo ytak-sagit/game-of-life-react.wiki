@@ -10,3 +10,4 @@
 - 開発時 Tips
   - [[Vite＋Bun 利用時の GitHub Pages へのデプロイ方法]]
   - [[Bun でのテスト実行方法]]
+  - [[Biome Tips]]
