@@ -7,4 +7,6 @@
   - #5: [[Setup devcontainer with Bun]]
   - #6: [[Setup React and TypeScript and Vite]]
   - #7: [[Setup Biome]]
-- [[Vite＋Bun 利用時の GitHub Pages へのデプロイ方法]]
+- 開発時 Tips
+  - [[Vite＋Bun 利用時の GitHub Pages へのデプロイ方法]]
+  - [[Bun でのテスト実行方法]]
