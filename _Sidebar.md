@@ -9,6 +9,7 @@
   - #7: [[Setup Biome]]
 - 開発時 Tips
   - [[Bun 利用時の TailwindCSS 導入方法]]
+  - [[React プロジェクトへの Emotion 導入方法]]
   - [[Vite＋Bun 利用時の GitHub Pages へのデプロイ方法]]
   - [[Bun でのテスト実行方法]]
   - [[Biome Tips]]
