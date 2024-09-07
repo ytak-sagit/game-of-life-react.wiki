@@ -36,7 +36,7 @@
 }
 ```
 
-## 3. [Viteを利用している場合] `vite.config.ts` の修正
+## 3.［Viteを利用している場合］`vite.config.ts` の修正
 
 ### `vite-tsconfig-paths` のインストール
 
